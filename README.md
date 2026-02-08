@@ -22,7 +22,7 @@ MSc dissertation project: a distraction-free web application for creative writer
 - Unit & integration testing  
 - SDLC-aligned development with documentation and defect remediation
 
-## [NeuraFlow - Java-Based Mobile App] (https://github.com/thekristenclark/NeuraFlow)
+### [NeuraFlow - Java-Based Mobile App](https://github.com/thekristenclark/NeuraFlow)
 **In-Progress**
 NeuraFlow is a mobile cognitive–motor training application designed to strengthen inhibitory control, reaction timing, and executive functioning through short, adaptive, research‑grounded tasks.
 
