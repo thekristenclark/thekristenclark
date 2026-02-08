@@ -20,7 +20,11 @@ Focused on designing, developing, and testing server-based applications using SD
 MSc dissertation project: a distraction-free web application for creative writers integrating plot, character, and story visualization tools.  
 - Server-based architecture using Java  
 - Unit & integration testing  
-- SDLC-aligned development with documentation and defect remediation  
+- SDLC-aligned development with documentation and defect remediation
+
+## [NeuraFlow - Java-Based Mobile App] (https://github.com/thekristenclark/NeuraFlow)
+**In-Progress**
+NeuraFlow is a mobile cognitive–motor training application designed to strengthen inhibitory control, reaction timing, and executive functioning through short, adaptive, research‑grounded tasks.
 
 ### (Coming Soon) Java User Management Service  
 - CRUD application demonstrating Java core concepts and unit testing  
