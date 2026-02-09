@@ -26,14 +26,6 @@ MSc dissertation project: a distraction-free web application for creative writer
 **In-Progress**
 NeuraFlow is a mobile cognitive–motor training application designed to strengthen inhibitory control, reaction timing, and executive functioning through short, adaptive, research‑grounded tasks.
 
-### (Coming Soon) Java User Management Service  
-- CRUD application demonstrating Java core concepts and unit testing  
-- Fully documented for maintainability  
-
-### (Coming Soon) Spring Boot API Skeleton  
-- REST API project with modular design and error handling  
-- Includes integration testing and project README  
-
 ---
 
 ## 📫 Connect with Me
